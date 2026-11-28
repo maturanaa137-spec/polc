@@ -1,0 +1,16 @@
+{
+  "name": "guildguard-discord-bot-24-7",
+  "version": "1.0.0",
+  "description": "Bot de Discord 24/7 generado desde GuildGuard Bot Studio",
+  "type": "module",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "node bot.mjs",
+    "deploy": "node deploy-commands.mjs"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

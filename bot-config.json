@@ -1,0 +1,272 @@
+{
+  "guildId": "1559877704797392946",
+  "guildName": "Polizei Emergency Hamburg 24/7",
+  "badges": [
+    {
+      "id": "plk-founder",
+      "name": "Insignia Comisaría General",
+      "description": "Máxima condecoración policial otorgada a la Comandancia General de Emergency Hamburg.",
+      "imageUrl": "/src/assets/images/badge_founder_crest_1795415048524.jpg",
+      "colorHex": "#D97706",
+      "rarity": "Legendaria",
+      "linkedRoleId": "1559877704797392950",
+      "linkedRoleName": "Comisario General",
+      "assignedCount": 0,
+      "source": "creada",
+      "createdBy": "Sistema",
+      "createdAt": "2026-10-12T14:20:00.000Z"
+    },
+    {
+      "id": "plk-moderator",
+      "name": "Escudo de Asuntos Internos",
+      "description": "Distintivo oficial para supervisores e inspectores encargados de la disciplina y patrullaje 24/7.",
+      "imageUrl": "/src/assets/images/badge_moderator_shield_1795415048842.jpg",
+      "colorHex": "#16A34A",
+      "rarity": "Épica",
+      "linkedRoleId": "1559877704797392951",
+      "linkedRoleName": "Inspector Jefe",
+      "assignedCount": 0,
+      "source": "creada",
+      "createdBy": "Sistema",
+      "createdAt": "2026-10-18T09:10:00.000Z"
+    },
+    {
+      "id": "plk-architect",
+      "name": "Placa Unidad Táctica SEK",
+      "description": "Insignia operativa para líderes de escuadra, instructores de academia y operativos especiales SEK.",
+      "imageUrl": "/src/assets/images/badge_architect_compass_1795415048670.jpg",
+      "colorHex": "#4F46E5",
+      "rarity": "Rara",
+      "linkedRoleId": "1559877704797392952",
+      "linkedRoleName": "Sargento Instructor",
+      "assignedCount": 0,
+      "source": "subida",
+      "createdBy": "Sistema",
+      "createdAt": "2026-11-02T18:45:00.000Z"
+    },
+    {
+      "id": "plk-verified",
+      "name": "Placa de Agente Verificado",
+      "description": "Credencial base para policías en activo que aprobaron su postulación y recibieron placa P-XX.",
+      "imageUrl": "/src/assets/images/badge_verified_seal_1795415048564.jpg",
+      "colorHex": "#0284C7",
+      "rarity": "Común",
+      "linkedRoleId": "1559877704797392953",
+      "linkedRoleName": "Agente Verificado",
+      "assignedCount": 0,
+      "source": "subida",
+      "createdBy": "Sistema",
+      "createdAt": "2026-11-05T11:30:00.000Z"
+    }
+  ],
+  "formTemplates": [
+    {
+      "id": "FRM-POLICIA",
+      "title": "Postulación Policía — Emergency Hamburg",
+      "headerTitle": "🛡️ ¡DEMUESTRA TU VALOR, CONVIÉRTETE EN POLICÍA!",
+      "bannerImageUrl": "/assets/aistudio/image_9f7ab4f5.png",
+      "description": "Formulario oficial de ingreso al cuerpo policial de Emergency Hamburg. Responde cada pregunta con criterio, respeto a la cadena de mando y compromiso.",
+      "autoRoleId": "1559877704797392953",
+      "autoRoleName": "Agente Verificado",
+      "autoBadgeId": "plk-verified",
+      "questions": [
+        "Nombre de Roblox",
+        "Usuario de Discord",
+        "¿Qué edad tenés?",
+        "¿Cuánto tiempo llevás jugando Emergency Hamburg?",
+        "¿Qué diferencia hay entre autoridad y abuso de autoridad?",
+        "¿Cómo actuarías ante un ciudadano que no respeta las indicaciones?",
+        "¿Qué significa mantener la disciplina dentro de una comisaría?",
+        "¿Por qué es importante respetar la cadena de mando?",
+        "Durante un servicio, varios oficiales desobedecen las instrucciones del responsable. ¿Cómo recuperarías el orden sin generar más conflictos?",
+        "Un ciudadano acusa públicamente a la policía de actuar incorrectamente, pero todavía no hay pruebas suficientes. ¿Cómo procederías?",
+        "Descubrís que un compañero está utilizando su rango para conseguir beneficios personales. ¿Qué harías y cómo informarías lo ocurrido?",
+        "Dos unidades policiales presentan versiones completamente diferentes sobre un mismo incidente. ¿Cómo determinarías qué ocurrió?",
+        "¿Qué harías si la dirección te ordena algo que contradice el reglamento institucional?",
+        "¿Cómo garantizarías que las decisiones disciplinarias sean justas para todos los rangos?",
+        "¿Qué significa mantener el canal de radio despejado?",
+        "Dos superiores transmiten instrucciones contradictorias. ¿Cómo procedés?",
+        "¿Por qué está prohibido utilizar la radio para conversaciones personales durante un servicio y qué consecuencias puede tener transmitir información falsa o confusa?",
+        "¿Estás preparado para hacer parte del equipo?"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "frm-staff",
+      "title": "Postulación a Inspector / Supervisor",
+      "description": "Formulario oficial para integrar el equipo de moderación 24/7 del servidor.",
+      "autoRoleId": "1559877704797392951",
+      "autoRoleName": "Inspector Jefe",
+      "autoBadgeId": "plk-moderator",
+      "questions": [
+        "Disponibilidad horaria diaria",
+        "Experiencia previa moderando comunidades",
+        "¿Cómo manejarías un intento de raid?"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "frm-badge",
+      "title": "Solicitud de Placa Policial P-XX",
+      "description": "Validación rápida para recibir la placa y rol Verificado automáticamente al aprobarse.",
+      "autoRoleId": "1559877704797392953",
+      "autoRoleName": "Agente Verificado",
+      "autoBadgeId": "plk-verified",
+      "questions": [
+        "Motivo de ingreso al servidor",
+        "¿Aceptas las reglas de convivencia y auditoría?"
+      ],
+      "enabled": true
+    }
+  ],
+  "roles": [
+    {
+      "id": "1559877704797392950",
+      "name": "Comisario General",
+      "colorHex": "#D97706",
+      "memberCount": 0,
+      "position": 5,
+      "permissionsSummary": "Alto Mando, Strikes, Operativos, Respaldos",
+      "managedByBot": true
+    },
+    {
+      "id": "1559877704797392951",
+      "name": "Inspector Jefe",
+      "colorHex": "#16A34A",
+      "memberCount": 0,
+      "position": 4,
+      "permissionsSummary": "Asuntos Internos, Rangos, Revisar Postulaciones",
+      "managedByBot": true
+    },
+    {
+      "id": "1559877704797392952",
+      "name": "Sargento Instructor",
+      "colorHex": "#4F46E5",
+      "memberCount": 0,
+      "position": 3,
+      "permissionsSummary": "Academia, Líder de Patrulla, Operativos",
+      "managedByBot": true
+    },
+    {
+      "id": "1559877704797392953",
+      "name": "Agente Verificado",
+      "colorHex": "#0284C7",
+      "memberCount": 0,
+      "position": 2,
+      "permissionsSummary": "Fichar /servicio, Patrullar, Unirse a Operativos",
+      "managedByBot": true
+    },
+    {
+      "id": "1559877704797392954",
+      "name": "Cadete Policial",
+      "colorHex": "#9333EA",
+      "memberCount": 0,
+      "position": 1,
+      "permissionsSummary": "Patrulla Supervisada, Radio Básica",
+      "managedByBot": false
+    }
+  ],
+  "controllers": [
+    {
+      "id": "ctrl-mwtftlap",
+      "userId": "1347443817711931443",
+      "username": "elsonso0942_32459",
+      "roleLevel": "Alto Mando",
+      "permissions": {
+        "manageBadges": true,
+        "manageForms": true,
+        "manageRoles": true,
+        "manageBackups": true,
+        "manageNotifications": true
+      },
+      "addedBy": "Sistema",
+      "addedAt": "2026-11-23T15:45:38.833Z"
+    },
+    {
+      "id": "ctrl-mwtfwb7d",
+      "userId": "1538847100144713728",
+      "username": "anonimo009233",
+      "roleLevel": "Alto Mando",
+      "permissions": {
+        "manageBadges": true,
+        "manageForms": true,
+        "manageRoles": true,
+        "manageBackups": true,
+        "manageNotifications": true
+      },
+      "addedBy": "Sistema",
+      "addedAt": "2026-11-23T15:47:45.721Z"
+    }
+  ],
+  "shiftReports": [
+    {
+      "id": "TRN-MWYFQD9G-ZKH4",
+      "officerId": "1347443817711931443",
+      "officerTag": "elsonso0942_32459",
+      "hours": 24,
+      "minutes": 59,
+      "totalMinutes": 1499,
+      "xpGained": 9000,
+      "unit": "Civil / Encubierto",
+      "arrestsCount": 0,
+      "ticketsCount": 0,
+      "evidenceImageUrl": "https://cdn.discordapp.com/ephemeral-attachments/1575201349056995469/1575718300048953344/Captura_de_pantalla_2026-11-25_230048.png?ex=6b0a4d86&is=6b08fc06&hm=29fbb5a937ee349d5ada48a80492d4f2b969c6edf7fba181bff295dd1344f984&",
+      "origin": "Discord",
+      "createdAt": "2026-11-27T03:41:59.331Z"
+    },
+    {
+      "id": "TRN-MWYFOIJE-L5NB",
+      "officerId": "1139906795763154964",
+      "officerTag": "wuensley_43582",
+      "hours": 1,
+      "minutes": 44,
+      "totalMinutes": 104,
+      "xpGained": 475,
+      "unit": "Patrulla Urbana",
+      "arrestsCount": 4,
+      "ticketsCount": 0,
+      "partnerTag": "no",
+      "evidenceImageUrl": "https://cdn.discordapp.com/ephemeral-attachments/1575201349056995469/1575717935291310222/rn_image_picker_lib_temp_7d65de72-c18a-4340-9e58-ecbb1ab4fafa.jpg?ex=6b0a4d2f&is=6b08fbaf&hm=1575af5983459f00ec56ddd6b972de26d979dc5305928e40018d091f3e92368d&",
+      "origin": "Discord",
+      "createdAt": "2026-11-27T03:40:32.857Z"
+    }
+  ],
+  "chiefRatings": [],
+  "wantedNotices": [],
+  "reminders": [],
+  "dmConfig": {
+    "notifyOnPlateAssigned": true,
+    "notifyOnMention": true,
+    "mentionScope": "everyone",
+    "mentionCooldownSeconds": 45
+  },
+  "notifications": {
+    "enabled": true,
+    "auditChannelId": "",
+    "alertsChannelId": "",
+    "formsChannelId": "",
+    "badgesChannelId": "",
+    "moderatorMentionRoleId": "",
+    "webhookUrl": "",
+    "quietHoursEnabled": false,
+    "quietHoursStart": "02:00",
+    "quietHoursEnd": "07:00",
+    "digestMode": "inmediato",
+    "events": {
+      "roleChanges": true,
+      "unauthorizedAttempts": true,
+      "formSubmissions": true,
+      "formDecisions": true,
+      "badgeCreatedOrUploaded": true,
+      "backupActions": true,
+      "moderatorAlerts": true
+    },
+    "shiftsChannelId": ""
+  },
+  "uptimeConfig": {
+    "keepAliveEnabled": true,
+    "autoBackupHours": 12,
+    "autoReconnect": true,
+    "healthEndpointPath": "/api/health"
+  }
+}
